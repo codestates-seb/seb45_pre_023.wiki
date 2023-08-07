@@ -1,1 +1,0 @@
-six man`s sidebar
