@@ -3,6 +3,6 @@
 ## 요구사항 정의서
 요구사항 정의서 바로가기 ☞ [google sheet](https://docs.google.com/spreadsheets/d/1C4qRF3eWjjgDTqNwf9SGeM2RRwP377pgMuSBPl8aR2g/edit#gid=0)
 
-## DB 테이블 설계 ERD
+## 테이블 명세서 ERD
 DB 테이블 설계 바로가기 ☞ https://www.erdcloud.com/d/N4cege9dNa2cn62sZ
 
