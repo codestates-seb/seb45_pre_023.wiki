@@ -6,3 +6,7 @@
 ## 테이블 명세서 ERD
 DB 테이블 설계 바로가기 ☞ https://www.erdcloud.com/d/N4cege9dNa2cn62sZ
 
+## API 문서 (작성 중)
+http://ec2-43-201-249-199.ap-northeast-2.compute.amazonaws.com
+- 완료 : OAuth, JWT 로그인 및 회원가입, member CRUD 기능
+
