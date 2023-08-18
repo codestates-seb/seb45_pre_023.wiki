@@ -9,11 +9,10 @@
 ## 테이블 명세서 ERD
 DB 테이블 설계 바로가기 ☞ https://www.erdcloud.com/d/N4cege9dNa2cn62sZ
 
-## API 문서 (작성 중)
+## API 문서 (RestDocs)
 API 문서 바로가기 ☞ http://ec2-43-201-249-199.ap-northeast-2.compute.amazonaws.com
 - 완료 : 기본 CRUD 기능
 - **문서 내에 로그인할 수 있는 ID, PW 적어놨습니다.** ("test@google.com", "1q2w3e4r!")
-- 질문에 대한 tag 수정, 삭제 등은 아직 구현 x
 
 ## AWS CloudWatch 대시보드
 대시보드 바로가기 ☞ https://cloudwatch.amazonaws.com/dashboard.html?dashboard=sixman-dashboard&context=eyJSIjoidXMtZWFzdC0xIiwiRCI6ImN3LWRiLTU4OTc5NDU0NjI0NCIsIlUiOiJ1cy1lYXN0LTFfUXd0TzZvdWxRIiwiQyI6IjEyZ2E2M2NrNDZzMHBudTZqZTI4c25tamZ2IiwiSSI6InVzLWVhc3QtMTplODE5M2I5YS0wMGQyLTRkZTQtYWNmYy1hZmQ5OThmZWQwMzEiLCJPIjoiYXJuOmF3czppYW06OjU4OTc5NDU0NjI0NDpyb2xlL3NlcnZpY2Utcm9sZS9DV0RCU2hhcmluZy1QdWJsaWNSZWFkT25seUFjY2Vzcy01VTg0VFA3TSIsIk0iOiJQdWJsaWMifQ%3D%3D&start=PT1H&end=null
