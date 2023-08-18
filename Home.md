@@ -3,6 +3,9 @@
 ## 요구사항 정의서
 요구사항 정의서 바로가기 ☞ [google sheet](https://docs.google.com/spreadsheets/d/1C4qRF3eWjjgDTqNwf9SGeM2RRwP377pgMuSBPl8aR2g/edit#gid=0)
 
+## 개발자 테스트
+개발자 테스트 목록 바로가기 ☞ https://docs.google.com/spreadsheets/d/1j2-iqo2TJuri0KunnhVAj8OvrOuz28Dur0TpCuien_8/edit#gid=980196063
+
 ## 테이블 명세서 ERD
 DB 테이블 설계 바로가기 ☞ https://www.erdcloud.com/d/N4cege9dNa2cn62sZ
 
