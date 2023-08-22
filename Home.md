@@ -10,7 +10,7 @@
 DB 테이블 설계 바로가기 ☞ https://www.erdcloud.com/d/N4cege9dNa2cn62sZ
 
 ## API 문서 (RestDocs)
-API 문서 바로가기 ☞ http://ec2-43-201-249-199.ap-northeast-2.compute.amazonaws.com
+API 문서 바로가기 ☞ http://ec2-3-39-228-109.ap-northeast-2.compute.amazonaws.com
 - 완료 : 기본 CRUD 기능
 - **문서 내에 로그인할 수 있는 ID, PW 적어놨습니다.** ("test@google.com", "1q2w3e4r!")
 
